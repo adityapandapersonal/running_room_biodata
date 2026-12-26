@@ -389,6 +389,16 @@
       "photo": "assets/photos/Apranamanik.jpeg",
       "signature": "assets/signatures/Apranamanik.jpeg",
       "updatedAt": "2026-11-02"
+    },
+    {
+      "id": "Rishabhyadav",
+      "idCardNo": "RR/DGG/1111",
+      "fullName": "RISHABH YADAV",
+      "designation": "D.E.O.",
+      "phone": "6266153032",
+      "photo": "assets/photos/Rishabhyadav.jpeg",
+      "signature": "assets/signatures/Rishabhyadav.jpeg",
+      "updatedAt": "2026-12-26"
     }
   ]
 }
